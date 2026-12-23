@@ -13,7 +13,7 @@ detection and metrics exporter belong to AMD; gaps there are fixed in
 offered upstream rather than reimplemented here. This operator *consumes* AMD's.
 
 Design and rationale live in
-[Glimmer GEP-0753](https://github.com/baldwinSPC/glimmer/blob/main/docs/geps/0753-amd-ai-halo.md).
+[Glimmer GEP-0753](https://github.com/baldwinSPC/glimmer/blob/main/docs/geps/implemented/0753-amd-ai-halo.md).
 Implementation is tracked on this repository's issues.
 
 ## Why this layer exists at all
