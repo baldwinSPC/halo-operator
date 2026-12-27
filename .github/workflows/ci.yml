@@ -9,11 +9,9 @@ on:
 
 jobs:
   verify:
-    # A self-hosted ARC scale set on the Spark cluster. It runs in Kubernetes
-    # container-hook mode with ACTIONS_RUNNER_REQUIRE_JOB_CONTAINER=true, so
-    # naming a container is mandatory, not stylistic — a job without one is
-    # rejected by the runner.
-    runs-on: glimmer-arm64-halo-operator
+    # GitHub-hosted arm64 runner by default; set HALO_RUNNER_ARM64 to point
+    # back to a self-hosted arm64 scale set without editing the workflow.
+    runs-on: ${{ vars.HALO_RUNNER_ARM64 || 'ubuntu-24.04-arm' }}
     # Measured over the 37 most recent completed runs (2026-10-06): median 2.0
     # min, p90 4.1, p99 and max 10.4. About twice the slowest. Glimmer's runner
     # install refuses a job deadline shorter than any job's timeout (glimmer
